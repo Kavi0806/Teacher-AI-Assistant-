@@ -1,0 +1,38 @@
+<!-- Student Dashboard (student.html) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Student Dashboard</h1>
+    </header>
+    
+    <div class="dashboard">
+        <label for="studentIdInput">Enter Your Student ID:</label>
+        <input type="text" id="studentIdInput" placeholder="Enter Student ID">
+        <button onclick="fetchGrades()">View Grades</button>
+        
+        <h3>Your Grades</h3>
+        <ul id="studentGrades"></ul>
+    </div>
+    
+    <script>
+        function fetchGrades() {
+            const studentId = document.getElementById("studentIdInput").value;
+            const storedData = localStorage.getItem(studentId);
+
+            if (storedData) {
+                const { fileName, score, feedback } = JSON.parse(storedData);
+                document.getElementById("studentGrades").innerHTML = `<li>${fileName}: ${score}% - Feedback: ${feedback}</li>`;
+            } else {
+                alert("No grades found for this Student ID.");
+            }
+        }
+    </script>
+</body>
+</html>

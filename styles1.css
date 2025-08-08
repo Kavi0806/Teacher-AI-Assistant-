@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #333;
+    padding: 20px;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+}
+
+.navbar .logo img {
+    width: 120px;
+}
+
+.navbar nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.auth-buttons a {
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+.login {
+    color: #333;
+}
+
+.signup {
+    background: #5c88da;
+    color: white;
+}
+.signup:hover {
+    background-color: #0056b3;
+}
+
+/* Hero Section */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 50px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.tagline {
+    font-size: 14px;
+    color: #f30688;
+}
+
+h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: #4a73e8;
+}
+
+.highlight2 {
+    color: #8fbef5;
+}
+
+.hero-text p {
+    font-size: 1rem;
+    color: #666;
+    margin: 15px 0;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.primary {
+    background: #0056b3;
+    color: white;
+}
+
+.secondary {
+    background: transparent;
+    border: 2px solid #0056b3;
+    color: #0056b3;
+}
+
+/* Image Grid */
+.hero-images {
+    text-align: center;
+}
+
+.image-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.image-grid img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.img-large {
+    grid-column: span 2;
+    height: 250px;
+}
+.logo img {
+    width: 100%;  /* Adjust size as needed */
+    height: 100%; 
+    object-fit: cover;
+
+}
+.logo{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+}
